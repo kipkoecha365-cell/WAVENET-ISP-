@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAVENET | ISP Management</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="brand">
+            WAVENET
+            <small>ISP MANAGEMENT SYSTEM</small>
+        </div>
+
+        <nav>
+            <button onclick="showPage('dashboard')">Dashboard</button>
+            <button onclick="showPage('customers')">Customers</button>
+            <button onclick="showPage('plans')">Internet Plans</button>
+            <button onclick="showPage('subscriptions')">Subscriptions</button>
+            <button onclick="showPage('payments')">Payments</button>
+            <button onclick="showPage('routers')">Routers</button>
+            <button onclick="showPage('network')">Network Simulator</button>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            WAVENET Development Edition
+        </div>
+    </aside>
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <h1 id="page-title">Business Dashboard</h1>
+                <p>Internet Service Provider Management</p>
+            </div>
+
+            <div class="connection-status" id="connection-status">
+                Checking backend...
+            </div>
+        </header>
+
+        <section id="page-content">
+
+            <div class="loading">
+                Loading WAVENET...
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

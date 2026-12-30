@@ -1,0 +1,14 @@
+
+CREATE DATABASE IF NOT EXISTS wavenet_db
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+CREATE USER IF NOT EXISTS 'wavenet_app'@'localhost'
+IDENTIFIED BY '0748693580';
+
+GRANT SELECT, INSERT, UPDATE, DELETE,
+CREATE, ALTER, INDEX
+ON wavenet_db.*
+TO 'wavenet_app'@'localhost';
+
+FLUSH PRIVILEGES;
